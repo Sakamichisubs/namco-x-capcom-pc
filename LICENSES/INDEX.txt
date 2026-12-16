@@ -1,0 +1,8 @@
+Copies of license/notice files already present in the included source tree. Original notices remain in place.
+This index does not establish completeness. See THIRD_PARTY_NOTICES.md.
+
+LICENSE
+assets/fonts/OFL.txt
+fonts/OFL.txt
+runtime/src/ipu/NOTICE
+third_party/xxhash/LICENSE
