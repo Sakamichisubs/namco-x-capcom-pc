@@ -1,4 +1,4 @@
-# Namco x Capcom PC Edition — fan project
+# Namco x Capcom PC Edition
 
 **Beta / work in progress** · [Español](#español)
 
